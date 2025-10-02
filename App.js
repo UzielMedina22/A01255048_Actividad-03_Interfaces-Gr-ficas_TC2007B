@@ -1,4 +1,3 @@
-//'https://raw.githubusercontent.com/MarioDuran/react-native-course/refs/heads/main/Example3/Animales.json'
 import { Text, View, Image, StyleSheet, FlatList, SectionList, 
 ActivityIndicator } from 'react-native';
 import { useState, useEffect } from 'react';
